@@ -64,16 +64,16 @@ stages:
     deps:
     - path: data/raw/energy_demand/energy_demand.json
       hash: md5
-      md5: 2e17553b036211684a5f85d9cd1a63d2
-      size: 283946
+      md5: b47205de23f492d2099355640c9e27ae
+      size: 284063
     - path: data/raw/weather/forecast/weather_forecast.json
       hash: md5
-      md5: a15ca83d66c9c78ce096b60f593c3c66
-      size: 1896
+      md5: 601f171be24e1761469c36ac2f70db17
+      size: 1899
     - path: data/raw/weather/history/weather_history.json
       hash: md5
-      md5: 7104a92f21cbd82007084388accbc197
-      size: 212181
+      md5: ca0c0efda067574ac74fba3c51783d72
+      size: 212263
     - path: src/data/preprocess/merge_datasets.py
       hash: md5
       md5: 4f8d54bb8ced61a197a7ee7484d67bce
@@ -84,22 +84,22 @@ stages:
     outs:
     - path: data/preprocessed/final_dataset.csv
       hash: md5
-      md5: 7bec6a4f18d67c33674ae8ba83e8b619
-      size: 129996
+      md5: ba2916e05a337687b8453cfb5b7130fd
+      size: 130052
   validate:
     cmd: "cd gx && uv run python run_checkpoint.py\n"
     deps:
     - path: data/preprocessed/final_dataset.csv
       hash: md5
-      md5: 7bec6a4f18d67c33674ae8ba83e8b619
-      size: 129996
+      md5: ba2916e05a337687b8453cfb5b7130fd
+      size: 130052
   test_data:
     cmd: "uv run python src/data/test/test_data.py\n"
     deps:
     - path: data/preprocessed/final_dataset.csv
       hash: md5
-      md5: 7bec6a4f18d67c33674ae8ba83e8b619
-      size: 129996
+      md5: ba2916e05a337687b8453cfb5b7130fd
+      size: 130052
     - path: src/data/test/test_data.py
       hash: md5
       md5: a93f9fafa893260e900b056f393825a2
@@ -107,8 +107,8 @@ stages:
     outs:
     - path: data/reference
       hash: md5
-      md5: 32334644a480af7108c9b6798e00ddd7.dir
-      size: 129630
+      md5: 928635bc8fe9cb810d516567273aee4d.dir
+      size: 129686
       nfiles: 1
   train:
     cmd: "uv run python src/models/train.py\ngit commit -am \"Updated model on `date`
