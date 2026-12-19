@@ -35,8 +35,8 @@ stages:
     outs:
     - path: data/raw/weather/history/weather_history.json
       hash: md5
-      md5: 31da4641e6f22cee8c52cd630cfb5be5
-      size: 212345
+      md5: d743a8bf1d9ebf3d4753ae68c08f363f
+      size: 212428
   fetch_weather_forecast:
     cmd: "uv run python -m src.data.fetch.fetch_weather_forecast_data\ngit commit
       -am \"Updated weather forecast data on `date` with DVC pipeline and GitHub workflows\"\
