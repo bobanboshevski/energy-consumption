@@ -116,16 +116,16 @@ stages:
     deps:
     - path: data/preprocessed/final_dataset.csv
       hash: md5
-      md5: 4fa0d28ed979f91e28eaa504c789483a
-      size: 130191
+      md5: fe20c66d919adb668d321c28625aaf73
+      size: 130245
     - path: data/reference
       hash: md5
-      md5: 06ffcaf51f7fd8e6d651038dee978978.dir
-      size: 129825
+      md5: e3bc46d905373df0358c31a9908f12a5.dir
+      size: 129879
       nfiles: 1
     - path: gx/uncommitted
       hash: md5
-      md5: 6e50cbd80b2253a25ab5c9f516a42672.dir
+      md5: 8e2810cbdde22b69de825fff95849c66.dir
       size: 4217575
       nfiles: 26
     - path: src/models/preprocess.py
@@ -149,11 +149,11 @@ stages:
     outs:
     - path: models/model_energy_demand.keras
       hash: md5
-      md5: f84c8db63b0d85178fc32dc3046c68d2
+      md5: d341826556635015f5b9b1e76a21207f
       size: 411696
     - path: models/pipeline_energy_demand.pkl
       hash: md5
-      md5: 0f3c17d30bb80f43deb9b45ce69dee48
+      md5: cdd652150852a1d5fff1dc42bc6f4a23
       size: 3435
   train_univariate:
     cmd: "uv run python src/models/train_univariate.py\ngit commit -am \"Updated model
