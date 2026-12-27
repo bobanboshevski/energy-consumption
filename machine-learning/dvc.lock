@@ -55,8 +55,8 @@ stages:
     outs:
     - path: data/raw/weather/forecast/weather_forecast.json
       hash: md5
-      md5: bb5b186280f3110be442d2b00be8f29c
-      size: 1900
+      md5: b41db0d1c211c138dd200b8046f15ff6
+      size: 1904
   preprocess:
     cmd: "uv run python -m src.data.preprocess.merge_datasets\ngit commit -am \"Updated
       preprocessed data on `date` with DVC pipeline and GitHub workflow\" || true\n
