@@ -16,8 +16,8 @@ stages:
     outs:
     - path: data/raw/energy_demand/energy_demand.json
       hash: md5
-      md5: 6f55e03f490d724c05aba86c418c215b
-      size: 284991
+      md5: a2d36b7ae9c9bc226ebb4ddc1608a1d7
+      size: 285342
   fetch_weather_history:
     cmd: "uv run python -m src.data.fetch.fetch_weather_past_data\ngit commit -am
       \"Updated weather history data on `date` with DVC pipeline and GitHub workflows\"\
